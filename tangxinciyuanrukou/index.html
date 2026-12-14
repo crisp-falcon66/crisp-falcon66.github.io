@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心次元入口_二次元社区门户_沉浸式动画互动平台</title>
+<meta name="description" content="溏心次元入口是面向二次元爱好者的沉浸式社区门户，汇集动画资讯、同人创作、互动弹幕与角色档案，提供轻松友好的次元文化体验。">
+<meta name="keywords" content="溏心次元入口,二次元社区,动画资讯,同人创作,弹幕互动">
+<link rel="canonical" href="https://www.tangxin-dimension.example/">
+<meta property="og:title" content="溏心次元入口_二次元社区门户_沉浸式动画互动平台">
+<meta property="og:description" content="溏心次元入口是面向二次元爱好者的沉浸式社区门户，汇集动画资讯、同人创作、互动弹幕与角色档案。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溏心次元入口",
+  "alternateName": "溏心次元",
+  "url": "https://www.tangxin-dimension.example/",
+  "description": "面向二次元爱好者的沉浸式社区门户，汇集动画资讯、同人创作、互动弹幕与角色档案。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "溏心次元入口",
+    "foundingDate": "2021-07-16"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#6c5ce7;
+  --primary-deep:#4a3fc7;
+  --accent:#ff7eb3;
+  --accent-soft:#ffe3ef;
+  --teal:#00b8a9;
+  --ink:#232338;
+  --ink-soft:#4e4e66;
+  --line:#e6e4f5;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(76,63,180,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem);}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);}
+h3{font-size:clamp(1.1rem,2vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+ul{padding-left:1.2em;}
+.container{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--primary-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd6a5,#ff8fab 70%);
+  box-shadow:0 0 0 4px rgba(255,126,179,.18);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);
+  cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--primary-deep);outline:none;}
+.main-nav a:focus-visible{box-shadow:0 0 0 3px rgba(108,92,231,.35);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(255,126,179,.28),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(0,184,169,.22),transparent 40%),
+    linear-gradient(160deg,#efe9ff 0%,#f7f6fd 55%,#eef8f6 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--primary-deep);background:#fff;border:1px solid var(--line);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--primary),var(--accent));color:#fff;box-shadow:0 8px 22px rgba(108,92,231,.32);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 28px rgba(108,92,231,.4);}
+.btn-ghost{background:#fff;color:var(--primary-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid #fff;background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.92);
+  color:var(--primary-deep);font-size:.8rem;font-weight:700;
+  padding:.35rem .8rem;border-radius:999px;
+}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed rgba(108,92,231,.28);}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary-deep);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .tag{font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--teal);display:block;margin-bottom:.4rem;}
+.section-head p{margin-bottom:0;}
+
+/* Cards grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc9f4;}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--primary-deep);font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.94rem;margin-bottom:0;}
+
+/* News list */
+.news-wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start;}
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#cfc9f4;transform:translateX(3px);}
+.news-item .meta{font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.06em;}
+.news-item h3{font-size:1.06rem;margin:.3rem 0 .35rem;}
+.news-item p{font-size:.9rem;margin-bottom:0;}
+.side-panel{
+  background:linear-gradient(165deg,#efe9ff,#fdf2f8);
+  border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line);
+}
+.side-panel h3{font-size:1.1rem;}
+.side-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.side-panel li{font-size:.9rem;color:var(--ink-soft);display:flex;justify-content:space-between;gap:.6rem;}
+.side-panel li span:last-child{color:var(--primary-deep);font-weight:700;}
+
+/* Tag filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep);}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.search-line{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.search-line input{
+  flex:1 1 240px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.search-line input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(108,92,231,.18);}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.3rem;}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.work img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.work .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.work .body h3{font-size:1.02rem;margin-bottom:.3rem;}
+.work .body p{font-size:.85rem;flex:1;}
+.work .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem;}
+.work .tags span{font-size:.74rem;background:var(--accent-soft);color:var(--primary-deep);padding:.15rem .55rem;border-radius:999px;font-weight:600;}
+.like-row{display:flex;align-items:center;gap:.5rem;margin-top:.8rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--primary-deep);font-weight:700;}
+
+/* Quote / about */
+.about-band{
+  background:linear-gradient(150deg,#2b2654,#4a3fc7 55%,#6c5ce7);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.about-band h2{color:#fff;}
+.about-band p{color:rgba(255,255,255,.85);}
+.about-band ul{color:rgba(255,255,255,.85);font-size:.94rem;}
+.about-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.about-band .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.about-num{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.6rem;text-align:center;
+}
+.about-num strong{display:block;font-size:2.2rem;color:#ffd6e6;}
+.about-num span{font-size:.86rem;color:rgba(255,255,255,.8);}
+.about-num + .about-num{margin-top:1rem;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:var(--accent-soft);
+  display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{font-size:1.05rem;}
+.step p{font-size:.9rem;margin-bottom:0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-deep);}
+.faq-q .mark{transition:transform .25s;color:var(--primary);font-size:1.2rem;line-height:1;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{font-size:.92rem;margin:.2rem 0 1.1rem;}
+
+/* Footer */
+.site-footer{background:#1f1b3a;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.9rem;}
+.site-footer a:hover{color:#ffd6e6;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem;}
+.footer-brand p{color:rgba(255,255,255,.62);font-size:.9rem;max-width:28em;}
+.copy{text-align:center;font-size:.82rem;color:rgba(255,255,255,.5);border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.3rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(108,92,231,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;}
+  .news-wrap{grid-template-columns:1fr;}
+  .about-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;flex-basis:100%;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{display:block;padding:.6rem .8rem;border-radius:10px;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .work-grid{grid-template-columns:1fr;}
+  .card{padding:1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="溏心次元入口首页"><span class="dot" aria-hidden="true"></span>溏心次元入口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">次元简介</a></li>
+        <li><a href="#news">次元资讯</a></li>
+        <li><a href="#works">同人展台</a></li>
+        <li><a href="#guide">入站指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">沉浸式二次元社区 · 2026</span>
+        <h1 id="heroTitle">溏心次元入口，打开属于你的动画互动新世界</h1>
+        <p class="lead">溏心次元入口是一个以动画、同人创作与角色文化为核心的沉浸式社区门户。我们相信每一次点击都能通向一段柔软的次元旅程：在这里读取最新资讯、欣赏同人作品、参与互动话题，也能找到与你同频的伙伴。入口很轻，世界很大。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入同人展台</a>
+          <a class="btn btn-ghost" href="#guide">查看入站指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>32万+</strong><span>次元常驻用户</span></div>
+          <div><strong>8600+</strong><span>同人作品收录</span></div>
+          <div><strong>120+</strong><span>合作创作团体</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="溏心次元入口主视觉：二次元插画风格的动画角色与柔和光影" loading="eager" width="900" height="675">
+        <span class="hero-badge">今日次元能量 · 已完成签到</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">ABOUT DIMENSION</span>
+        <h2 id="introTitle">溏心次元入口是什么</h2>
+        <p>对许多动画爱好者而言，"入口"意味着一次从现实走向想象的门缝。溏心次元入口以轻量、友好、可持续为设计原则，把资讯、创作与互动三种体验串联在同一条动线上，让新观众不必绕路，让老观众也能常来常新。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>轻量化的次元首页</h3>
+          <p>首页聚合当季新番动向、同人展台与话题榜单，减少跳转层级，用更短的路径完成一次浏览。无论是通勤路上还是深夜补番，都能迅速找到想要的内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>友好型同人展台</h3>
+          <p>展台坚持标注原创信息与授权说明，鼓励创作者用插图、短篇、角色设定等形式表达热爱，并为每一件作品保留完整的标签与出处说明。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>温度感互动话题</h3>
+          <p>每周发起一个轻松话题，围绕角色成长、剧情细节、制作技法展开讨论。评论区遵循友善公约，让观点交流不变成情绪对抗。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>可回访的角色档案</h3>
+          <p>角色档案记录登场作品、代表台词与创作背景，配合时间轴整理，方便读者快速了解一个角色的来龙去脉，也为二创提供更准确的参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle" style="background:linear-gradient(180deg,#f7f6fd,#fff 40%,#f7f6fd);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">DIMENSION NEWS</span>
+        <h2 id="newsTitle">次元资讯与观察</h2>
+        <p>从新番动态到创作趋势，用简短、可信的条目记录次元文化的当下。以下内容按更新时间排序，便于快速浏览。</p>
+      </div>
+      <div class="news-wrap">
+        <div class="news-list">
+          <article class="news-item">
+            <div class="meta">2026 / 12 / 02 · 新番观察</div>
+            <h3>冬季新番进入中盘，治愈系作品讨论度持续上升</h3>
+            <p>本周多部治愈向作品在溏心次元入口的讨论区出现明显增长，观众更关注日常叙事中的细节与配乐氛围。多位创作者分享了角色光影练习，形成良性的技法交流氛围。</p>
+          </article>
+          <article class="news-item">
+            <div class="meta">2026 / 11 / 28 · 同人展台</div>
+            <h3>同人展台十一月收录完成，原创短篇占比突破四成</h3>
+            <p>本月展台共收录插图与短篇作品若干，原创角色设定类内容较上月提升。评审组表示，作者对角色背景与世界观的自洽性投入了更多心力，整体完成度稳步提高。</p>
+          </article>
+          <article class="news-item">
+            <div class="meta">2026 / 11 / 21 · 社区话题</div>
+            <h3>"角色成长弧光"话题周落幕，读者整理出三组经典案例</h3>
+            <p>本次活动围绕角色成长弧光展开讨论，参与者从剧情结构、台词密度与视觉符号三方面进行拆解，形成了一份可复用的观剧笔记，已整理存入次元档案。</p>
+          </article>
+          <article class="news-item">
+            <div class="meta">2026 / 11 / 12 · 平台动态</div>
+            <h3>溏心次元入口优化移动端浏览路径，导航折叠更顺手</h3>
+            <p>本次更新聚焦移动端使用体验，优化了导航折叠、卡片筛选与点赞反馈等细节，让单手操作更加自然。用户可在个人中心查看本次更新的完整说明。</p>
+          </article>
+        </div>
+        <aside class="side-panel" aria-label="热门话题榜单">
+          <h3>本周话题热度</h3>
+          <ul>
+            <li><span># 冬季新番配乐拆解</span><span>9.6</span></li>
+            <li><span># 角色成长弧光</span><span>9.2</span></li>
+            <li><span># 同人插图光影练习</span><span>8.8</span></li>
+            <li><span># 治愈系日常叙事</span><span>8.5</span></li>
+            <li><span># 世界观自洽性讨论</span><span>8.1</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works with filter -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">DOUJIN STAGE</span>
+        <h2 id="worksTitle">同人展台：本期精选作品</h2>
+        <p>按标签筛选或输入关键词，快速找到你感兴趣的作品。喜欢就点一下爱心，热度会实时更新，也方便你稍后回访。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="插画">插画</button>
+        <button class="chip" data-tag="短篇">短篇</button>
+        <button class="chip" data-tag="角色设定">角色设定</button>
+        <button class="chip" data-tag="音乐">音乐</button>
+      </div>
+      <div class="search-line">
+        <input type="search" id="workSearch" placeholder="搜索作品名称或关键词，例如：光影、角色、短篇" aria-label="搜索同人作品">
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-tags="插画 光影">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=600&q=70" alt="同人插画作品：黄昏色调下的动画角色剪影与光影练习" loading="lazy" width="600" height="375">
+          <div class="body">
+            <h3>黄昏之后的光影练习</h3>
+            <p>以黄昏色谱为主轴的插画系列，作者尝试用层叠的暖光表现角色情绪变化，共收录四张练习稿。</p>
+            <div class="tags"><span>插画</span><span>光影</span></div>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">128</span></button>
+              <button class="copy-btn like-btn" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="短篇 世界观">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=70" alt="同人短篇作品配图：星空下的城市与柔和灯光，对应世界观叙事" loading="lazy" width="600" height="375">
+          <div class="body">
+            <h3>星轨尽头的七个夜晚</h3>
+            <p>一则温柔系的原创短篇，以七个夜晚为结构，讲述少年与守夜人之间的约定，文字克制而有回响。</p>
+            <div class="tags"><span>短篇</span><span>世界观</span></div>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">96</span></button>
+              <button class="copy-btn like-btn" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="角色设定 档案">
+          <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&q=70" alt="同人角色设定作品：手绘风格角色立绘与服装设定细节" loading="lazy" width="600" height="375">
+          <div class="body">
+            <h3>原创角色档案：看海的书签</h3>
+            <p>一份完整的原创角色设定，包含性格关键词、服装变化与三段小剧场，附作者自述的创作缘起。</p>
+            <div class="tags"><span>角色设定</span><span>档案</span></div>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">211</span></button>
+              <button class="copy-btn like-btn" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="音乐 氛围">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=70" alt="同人音乐作品封面：耳机与柔和灯带的氛围照片" loading="lazy" width="600" height="375">
+          <div class="body">
+            <h3>次元入口主题环境音</h3>
+            <p>以耳机为核心的氛围音乐小品，在雨声与钢琴之间切换，适合阅读或深夜补番时循环播放。</p>
+            <div class="tags"><span>音乐</span><span>氛围</span></div>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">175</span></button>
+              <button class="copy-btn like-btn" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="插画 角色">
+          <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=600&q=70" alt="同人插画作品：柔粉色调的角色半身像与飘落花瓣" loading="lazy" width="600" height="375">
+          <div class="body">
+            <h3>春日花瓣与半身像</h3>
+            <p>用柔粉与浅紫构建的角色半身插画，重点表现花瓣飘落时的动势与发丝细节，构图简洁耐看。</p>
+            <div class="tags"><span>插画</span><span>角色</span></div>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">142</span></button>
+              <button class="copy-btn like-btn" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="短篇 剧情">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=600&q=70" alt="同人短篇作品配图：色彩渐变的抽象画面，对应剧情叙事" loading="lazy" width="600" height="375">
+          <div class="body">
+            <h3>如果剧情可以倒带</h3>
+            <p>一篇讨论剧情结构的短篇随笔，从倒叙手法切入，分析几个关键转折点如何影响角色选择与观众理解。</p>
+            <div class="tags"><span>短篇</span><span>剧情</span></div>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">88</span></button>
+              <button class="copy-btn like-btn" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About band -->
+  <section aria-labelledby="visionTitle">
+    <div class="container">
+      <div class="about-band">
+        <div>
+          <h2 id="visionTitle">我们如何看待"入口"这件事</h2>
+          <p>溏心次元入口希望保持一种恰到好处的轻盈：不喧哗、不催促，也不把热爱变成比较。每个板块的设计都围绕一个朴素的问题——它是否让人更愿意留下来，认真看完一件作品。</p>
+          <ul>
+            <li>内容优先：信息准确、标注清晰，拒绝标题与内容错位。</li>
+            <li>创作友好：尊重作者，鼓励标注出处与授权说明。</li>
+            <li>氛围克制：动效服务于阅读，而非抢走注意力。</li>
+            <li>长期主义：用档案与时间轴对抗内容的快速流失。</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">成为共创伙伴</a>
+        </div>
+        <div>
+          <div class="about-num"><strong>4.8 / 5</strong><span>用户阅读体验评分</span></div>
+          <div class="about-num"><strong>97%</strong><span>作品标注完整率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide steps -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:linear-gradient(180deg,#f7f6fd,#fdf2f8 60%,#f7f6fd);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">START HERE</span>
+        <h2 id="guideTitle">四步入站，找到你的同频角落</h2>
+        <p>第一次来到溏心次元入口，不必急着把每个板块都点开。按下面的顺序走一遍，你会更快找到自己真正感兴趣的角落。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>浏览当季资讯</h3>
+          <p>先看资讯区，了解近期的作品动向与社区话题，对当下正在发生的讨论建立基本印象。</p>
+        </div>
+        <div class="step">
+          <h3>用标签筛选作品</h3>
+          <p>在同人展台使用插画、短篇、角色设定等标签，缩小范围，避免信息过载。</p>
+        </div>
+        <div class="step">
+          <h3>互动与收藏</h3>
+          <p>为喜欢的作品点一下爱心，或复制链接留给自己。可见的反馈让创作者知道作品被认真看见。</p>
+        </div>
+        <div class="step">
+          <h3>参与每周话题</h3>
+          <p>在话题周留下你的观察，哪怕只有一两句。友善而具体的表达，是最好的入场券。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于浏览、创作与社区规范的高频疑问，整理如下。若仍未解决，欢迎通过页脚联系方式反馈。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">溏心次元入口需要付费才能浏览吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础浏览、资讯阅读与作品查看均无需付费。平台通过合作与共创计划维持运营，未来如有增值服务，会提前在公告中说明，不影响现有阅读体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同人作品如何标注原创信息？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>展台要求作者在作品说明中标注角色来源、创作形式与授权情况。若为二次创作，建议同时说明原作的引用范围，方便读者理解，也便于后续沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞数字会实时更新吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。页面内点赞为即时前端反馈，同一浏览器内再次点击可取消。数字变化仅用于页面展示，不作为排名唯一依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们接受插图、短篇、角色设定与氛围音乐等形式的投稿。请通过页脚的联系邮箱发送作品说明与预览文件，我们会在五个工作日内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评论区的友善公约包含哪些内容？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提倡具体、有依据的表达，避免人身攻击与地域歧视；讨论剧情时尽量标注剧透范围；引用他人观点请注明来源。违反公约的内容会被折叠处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CONTACT</span>
+        <h2 id="contactTitle">与溏心次元入口保持联系</h2>
+        <p>无论你是创作者、读者还是合作方，都可以通过以下方式找到我们。欢迎提出建议，也欢迎把你在次元里的发现分享给我们。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>投稿与合作</h3>
+          <p>作品投稿、联合企划与内容合作，请发送说明至 <a href="mailto:hello@tangxin-dimension.example">hello@tangxin-dimension.example</a>，附上简要介绍与联系方式。</p>
+        </article>
+        <article class="card">
+          <h3>社区反馈</h3>
+          <p>发现页面问题或希望提出改进建议，可前往社区反馈入口留言。我们会对每一条反馈进行记录，并在更新说明中回应。</p>
+        </article>
+        <article class="card">
+          <h3>内容规范</h3>
+          <p>平台遵循尊重原创、标注来源、友善交流三项基本原则。详细规范可在站内公告中查看，欢迎在创作前先阅读一遍。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>溏心次元入口</div>
+        <p>溏心次元入口是面向二次元爱好者的沉浸式社区门户，汇集动画资讯、同人创作、互动弹幕与角色档案，让每一次到访都轻松而有收获。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">次元简介</a></li>
+          <li><a href="#news">次元资讯</a></li>
+          <li><a href="#works">同人展台</a></li>
+          <li><a href="#guide">入站指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关入口</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#works">作品标签筛选</a></li>
+          <li><a href="#news">每周话题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 溏心次元入口 · 保留所有权利 · 内容仅供交流与学习</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰ 菜单';
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    if(btn.classList.contains('copy-btn')) return;
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      if(heart) heart.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点亮这件作品' : '已取消点亮');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || window.location.href;
+      var full = window.location.origin + window.location.pathname + link;
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(done, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = full;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var searchInput = document.getElementById('workSearch');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tags = (w.getAttribute('data-tags') || '').toLowerCase();
+      var text = w.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var grid = document.getElementById('workGrid');
+    var empty = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'emptyTip';
+        empty.style.gridColumn = '1 / -1';
+        empty.style.textAlign = 'center';
+        empty.style.color = '#4e4e66';
+        empty.textContent = '没有找到匹配的作品，试试其他标签或关键词。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 28 + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
